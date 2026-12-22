@@ -27,3 +27,30 @@ nota3 = float(input("Digite a terceira nota: "))
 print("Nota 1: ", nota1)
 print("Nota 2: ", nota2)
 print("Nota 3: ", nota3)
+
+
+
+# Verificando se o número é par ou ímpar
+numero = int(input("Digite um número: "))
+
+if numero % 2 == 1:
+    print("O número é ímpar")
+else:
+    print("O número é par")
+
+
+
+# Verificando qual é o maior número entre três números
+n1 = int (4)
+n2 = int (9)
+n3 = int (2)
+
+if n1 > n2 and n1 > n3:
+    print("O maior número é: ", n1)
+elif n2 > n1 and n2 > n3:
+    print("O maior número é: ", n2)
+else:
+    print("O maior número é: ", n3)
+
+
+
