@@ -54,3 +54,18 @@ else:
 
 
 
+# Calculando a soma de dois números recebidos do usuário
+numero1 = float(input("Digite o primeiro número: "))
+numero2 = float(input("Digite o segundo número: "))
+
+somar = (numero1 + numero2)
+
+print("A soma dos números é: ", somar)
+
+
+
+# Calculando a idade do usuário daqui a 5 anos
+idade = int(input("Digite sua idade: "))
+somar = idade + 5
+
+print("Sua idade daqui a 5 anos será: ", somar ,"anos")
