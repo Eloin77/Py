@@ -69,3 +69,24 @@ idade = int(input("Digite sua idade: "))
 somar = idade + 5
 
 print("Sua idade daqui a 5 anos será: ", somar ,"anos")
+
+
+# Calculando a média de três notas recebidas do usuário e verificando se o aluno foi aprovado ou reprovado
+nota1 = float(input("Digite a primeira nota: "))
+nota2 = float(input("Digite a segunda nota: "))
+nota3 = float(input("Digite a terceira nota: "))
+
+media = (nota1 + nota2 + nota3) / 3
+
+if media >= 6:
+    print("Aprovado com média: ", media)
+else:
+    print("Reprovado com média: ", media)
+
+
+
+# Criando um loop while que conta de 1 a 10
+contar = 0
+while contar < 10:
+    contar += 1
+    print("Contando: ", contar)
