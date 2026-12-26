@@ -90,3 +90,17 @@ contar = 0
 while contar < 10:
     contar += 1
     print("Contando: ", contar)
+
+
+
+# Criando um loop for que conta de 0 a 10
+for i in range(11):
+    print(i)
+
+
+
+# Criando um loop for que calcula a soma de 1 + i, onde i varia de 0 a 10
+somar = 0
+for i in range(11):
+    somar = 1 + i
+print("A soma de 1 + ", i, " é: ", somar)
